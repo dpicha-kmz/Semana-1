@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control</title>
+    <link rel="stylesheet" href="assets/css/panel.css">
+</head>
+<body>
+    <div class="phone-screen">
+        <div class="dashboard-header">
+            <div class="menu-icon">☰</div>
+            <div class="avatar">
+                <span>👤</span>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="progress-card">
+                <div class="progress-title">Tu progreso:</div>
+                <div class="progress-subtitle">Gramatica de Ingles</div>
+                <div class="chart-container">
+                    <div class="chart-inner">75%</div>
+                </div>
+            </div>
+
+            <h3 class="section-title">Lecciones de Hoy</h3>
+            <div class="lessons-grid">
+                <div class="lesson-card">
+                    <div class="lesson-icons">
+                        <span>📋</span>
+                        <span class="check-icon">✔</span>
+                    </div>
+                    <div class="lesson-text">Verbos Irregulares</div>
+                </div>
+                <div class="lesson-card">
+                    <div class="lesson-icons">
+                        <span>🕒</span>
+                        <span class="check-icon">✔</span>
+                    </div>
+                    <div class="lesson-text">Tiempos Pasados</div>
+                </div>
+            </div>
+
+            <h3 class="section-title">Anuncios</h3>
+            <div class="ad-card">
+                <div class="ad-icon">🔔</div>
+                <div class="ad-text">Importante</div>
+            </div>
+
+            <button class="logout-btn" onclick="cerrarSesion()">Cerrar Sesión</button>
+        </div>
+    </div>
+
+    <script src="assets/js/panel.js"></script>
+</body>
+</html>

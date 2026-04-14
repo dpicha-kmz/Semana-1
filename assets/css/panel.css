@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.phone-screen {
+    width: 375px;
+    height: 812px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-header {
+    background-color: #dcdcdc;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    background-color: #e6e0f7;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.dashboard-content {
+    padding: 25px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.progress-card {
+    background-color: #e6e7e9;
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.progress-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.progress-subtitle {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: conic-gradient(#4e6ef2 270deg, #fff 0deg);
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chart-inner {
+    width: 100px;
+    height: 100px;
+    background-color: #e6e7e9;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #4e6ef2;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.lessons-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.lesson-card {
+    flex: 1;
+    background-color: #e6e7e9;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.lesson-card:hover {
+    transform: translateY(-3px);
+}
+
+.lesson-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+}
+
+.check-icon {
+    color: #4e6ef2;
+}
+
+.lesson-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.ad-card {
+    background-color: #dcdcdc;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.ad-icon {
+    font-size: 24px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.ad-text {
+    font-weight: 600;
+}
+
+.logout-btn {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #ff5252;
+}

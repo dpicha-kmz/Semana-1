@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Bienvenido</title>
+    <!-- Ruta actualizada -->
+    <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+    <div class="phone-screen">
+        <div class="login-container">
+            <div class="login-card">
+                <h1 class="welcome-text">Bienvenido</h1>
+                
+                <div class="error-msg">Por favor completa todos los campos</div>
+
+                <div class="input-group">
+                    <label>Correo electronico</label>
+                    <div class="input-wrapper">
+                        <span>📧</span>
+                        <input type="email" placeholder="tu@email.com" id="email">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Contraseña</label>
+                    <div class="input-wrapper">
+                        <span>🔑</span>
+                        <input type="password" placeholder="••••••" id="password">
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Recuerdame</label>
+                </div>
+
+                <button class="login-btn" onclick="iniciarSesion()">Iniciar sesion</button>
+
+                <div class="links">
+                    <a href="#">Olvidaste tu contraseña</a>
+                    <a href="#">Nuevo usuario</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script externo ubicado en assets -->
+    <script src="assets/js/login.js"></script>
+</body>
+</html>
